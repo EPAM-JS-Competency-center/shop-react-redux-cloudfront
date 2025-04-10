@@ -22,7 +22,11 @@
     "cloudfront:build:deploy:nc": "npm run client:build:deploy:nc && npm run cloudfront:invalidateCache",
     "cloudfront:update:build:deploy": "npm run cloudfront:setup && npm run cloudfront:build:deploy",
     "cloudfront:update:build:deploy:nc": "npm run cloudfront:setup && npm run cloudfront:build:deploy:nc",
-    "serverless:remove": "sls remove"
+    "serverless:remove": "sls remove",
+    "cdk:build": "npm run build",
+  "cdk:synth": "cd infra && npx cdk synth",
+  "cdk:deploy": "cd cdk && npx cdk deploy",
+  "cdk:destroy": "cd cdk && npx cdk destroy"
   },
   "dependencies": {
     "@emotion/react": "^11.9.3",

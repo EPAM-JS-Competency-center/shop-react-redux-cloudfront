@@ -69,3 +69,9 @@ Combination of `cloudfront:setup` and `cloudfront:build:deploy` commands with or
 ### `serverless:remove`
 
 Remove an entire stack configured in `serverless.yml` via CloudFormation.
+
+
+## Deployment Links
+
+- **CloudFront URL**: https://d2va7y34dgtffh.cloudfront.net
+- **S3 Static Website URL**: http://infrastack-sitebucket397a1860-h8ioize9at4f.s3-website.ap-south-1.amazonaws.com/
