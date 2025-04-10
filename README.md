@@ -1,3 +1,11 @@
+# Task 2
+
+[Manual - S3 Bucket Object URL](https://atilla-gul-manual-bucket.s3.eu-central-1.amazonaws.com/index.html)
+[Manual - CloudFront URL](https://d2genrgutyq009.cloudfront.net)
+
+[CDK - S3 Bucket Object URL](https://deployreactappstack-deploymentfrontendbucket67ceb7-r38ymdxwlpre.s3.eu-central-1.amazonaws.com/index.html)
+[CDK - CloudFront URL](https://d3qxhukwsvp2nd.cloudfront.net)
+
 # React-shop-cloudfront
 
 This is frontend starter project for nodejs-aws mentoring program. It uses the following technologies:
