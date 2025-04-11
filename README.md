@@ -16,6 +16,16 @@ This is frontend starter project for nodejs-aws mentoring program. It uses the f
 - [Prettier](https://prettier.io/) as a code formatting tool
 - [TypeScript](https://www.typescriptlang.org/) as a type checking tool
 
+## Links
+
+### Link to CloudFront URL
+
+https://d2x7im1yk2wi06.cloudfront.net/
+
+### Link to S3-website
+
+http://task2host.s3-website.eu-central-1.amazonaws.com/
+
 ## Available Scripts
 
 ### `start`
