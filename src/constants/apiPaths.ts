@@ -1,9 +1,9 @@
 const API_PATHS = {
-  product: "https://.execute-api.eu-west-1.amazonaws.com/dev",
-  order: "https://.execute-api.eu-west-1.amazonaws.com/dev",
-  import: "https://.execute-api.eu-west-1.amazonaws.com/dev",
-  bff: "https://.execute-api.eu-west-1.amazonaws.com/dev",
-  cart: "https://.execute-api.eu-west-1.amazonaws.com/dev",
+  product: "https://6adfxh9pvj.execute-api.ap-south-1.amazonaws.com/prod",
+  order: "https://6adfxh9pvj.execute-api.ap-south-1.amazonaws.com/prod",
+  import: "https://9nifg4gzc3.execute-api.ap-south-1.amazonaws.com/prod",
+  bff: "https://6adfxh9pvj.execute-api.ap-south-1.amazonaws.com/prod",
+  cart: "https://6adfxh9pvj.execute-api.ap-south-1.amazonaws.com/prod",
 };
 
 export default API_PATHS;
