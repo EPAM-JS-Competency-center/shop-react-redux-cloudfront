@@ -2,6 +2,16 @@
 
 This is frontend starter project for nodejs-aws mentoring program. It uses the following technologies:
 
+## Deployment Links
+
+### Task 2.1
+- **CloudFront URL**: https://dxav215ymf4cn.cloudfront.net/
+- **S3 Website URL**: http://myshop-app-bucket-1.s3-website-us-east-1.amazonaws.com/
+
+### Task 2.2
+- **CloudFront URL**: https://d1o6oxvyuuepqp.cloudfront.net/
+
+
 - [Vite](https://vitejs.dev/) as a project bundler
 - [React](https://beta.reactjs.org/) as a frontend framework
 - [React-router-dom](https://reactrouterdotcom.fly.dev/) as a routing library
