@@ -2,6 +2,19 @@
 
 This is frontend starter project for nodejs-aws mentoring program. It uses the following technologies:
 
+# MyShop! App Deployment
+
+## Deployed URLs
+
+- **S3 Website URL**: https://staging.dl2cdx8jom3cc.amplifyapp.com/
+- **CloudFront URL**: djr542q376rjg.cloudfront.net
+
+## Notes
+- Deployed using AWS CDK (S3 + CloudFront).
+- CloudFront invalidation is triggered automatically during deployment.
+- Run `npm run full:deploy` to rebuild and redeploy app.
+- Run `npm run destroy:infra` to remove all AWS resources.
+
 - [Vite](https://vitejs.dev/) as a project bundler
 - [React](https://beta.reactjs.org/) as a frontend framework
 - [React-router-dom](https://reactrouterdotcom.fly.dev/) as a routing library

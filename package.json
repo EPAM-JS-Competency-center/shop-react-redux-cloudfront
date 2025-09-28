@@ -3,6 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
+    "build:app": "react-scripts build", 
+  "deploy:infra": "cd infrastructure && cdk deploy",
+  "synth:infra": "cd infrastructure && cdk synth",
+  "destroy:infra": "cd infrastructure && cdk destroy",
+  
     "start": "vite",
     "build": "tsc && vite build",
     "preview": "npm run build && vite preview",
@@ -17,12 +22,16 @@
     "client:build:deploy:nc": "npm run build && npm run client:deploy:nc",
     "cloudfront:setup": "sls deploy",
     "cloudfront:domainInfo": "sls domainInfo",
-    "cloudfront:invalidateCache": "sls invalidateCloudFrontCache",
-    "cloudfront:build:deploy": "npm run client:build:deploy && npm run cloudfront:invalidateCache",
+    "cloudfront:invalidateCache": "sls invalidateCloudFrontCache",    
     "cloudfront:build:deploy:nc": "npm run client:build:deploy:nc && npm run cloudfront:invalidateCache",
     "cloudfront:update:build:deploy": "npm run cloudfront:setup && npm run cloudfront:build:deploy",
     "cloudfront:update:build:deploy:nc": "npm run cloudfront:setup && npm run cloudfront:build:deploy:nc",
-    "serverless:remove": "sls remove"
+    "serverless:remove": "sls remove",    
+    "cdk:synth": "cd infrastructure && cdk synth",
+    "cdk:deploy": "cd infrastructure && cdk deploy",
+    "cdk:destroy": "cd infrastructure && cdk destroy",
+    "full:deploy": "npm run build && npm run cdk:deploy",
+    "cloudfront:build:deploy": "npm run build && npm run cloudfront:invalidateCache"
   },
   "dependencies": {
     "@emotion/react": "^11.9.3",
