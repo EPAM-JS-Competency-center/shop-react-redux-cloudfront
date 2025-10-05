@@ -68,8 +68,8 @@ export default function PageProductForm() {
                 <Grid item xs={12}>
                   <Field
                     component={TextField}
-                    name="description"
-                    label="Description"
+                    name="category"
+                    label="Category"
                     fullWidth
                     autoComplete="off"
                     multiline
