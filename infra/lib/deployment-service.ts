@@ -60,5 +60,11 @@ export class DeploymentService extends Construct {
       description: "The name of the S3 bucket",
       exportName: "BucketName",
     });
+
+    new CfnOutput(this, "DistributionId", {
+      value: distribution.distributionId,
+      description: "The CloudFront distribution ID",
+      exportName: "DistributionId",
+    });
   }
 }
