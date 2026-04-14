@@ -47,10 +47,14 @@ export class DeploymentService extends Construct {
 
     new CfnOutput(this, "CloudFrontURL", {
       value: distribution.domainName,
+      description : "The distribution URL",
+      exportName : "CloudFrontURL"
     });
 
     new CfnOutput(this, "S3WebsiteURL", {
+      description : "The S3 Bucket URL",
       value: bucket.bucketWebsiteUrl,
+      exportName : "S3WebsiteURL"
     });
   }
 }
