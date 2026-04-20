@@ -1,0 +1,20 @@
+{
+  "name": "my-store-app-infra",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "cdk"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.248.0",
+    "constructs": "^10.5.0",
+    "my-store-app": "file:.."
+  },
+  "devDependencies": {
+    "aws-cdk": "2.1118.0",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.9.3"
+  }
+}
