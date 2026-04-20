@@ -1,8 +1,8 @@
 {
-  "name": "infra",
+  "name": "backend",
   "version": "0.1.0",
   "bin": {
-    "infra": "bin/infra.js"
+    "backend": "bin/backend.js"
   },
   "scripts": {
     "build": "tsc",
