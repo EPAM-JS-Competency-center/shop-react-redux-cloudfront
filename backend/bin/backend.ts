@@ -1,6 +1,13 @@
 #!/usr/bin/env node
-import * as cdk from 'aws-cdk-lib/core';
-import { BackendStack } from '../lib/backend-stack';
+
+import * as cdk from 'aws-cdk-lib';
+
+import { ProductServiceStack }
+from '../lib/product-service-stack';
 
 const app = new cdk.App();
-new BackendStack(app, 'BackendStack', {});
+
+new ProductServiceStack(
+app,
+'ProductServiceStack'
+);

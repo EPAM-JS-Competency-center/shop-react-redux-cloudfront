@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../lambda/handlers/getProductsList.ts", "../../lambda/data/products.ts"],
+  "sourcesContent": ["import { products } from \"../data/products\";\r\n\r\nexport const handler = async () => {\r\n\treturn {\r\n\t\tstatusCode: 200,\r\n\t\theaders: {\r\n\t\t\t\"Access-Control-Allow-Origin\": \"*\",\r\n\t\t\t\"Access-Control-Allow-Headers\": \"Content-Type,Authorization\",\r\n\t\t\t\"Access-Control-Allow-Methods\": \"GET,OPTIONS\",\r\n\t\t},\r\n\t\tbody: JSON.stringify(products),\r\n\t};\r\n};", "export const products = [\r\n  {\r\n    id: \"1\",\r\n    title: \"Laptop\",\r\n    description: \"Gaming laptop\",\r\n    price: 1200,\r\n  },\r\n  {\r\n    id: \"2\",\r\n    title: \"Phone\",\r\n    description: \"Smartphone\",\r\n    price: 700,\r\n  },\r\n  {\r\n    id: \"3\",\r\n    title: \"Headphones\",\r\n    description: \"Wireless headphones\",\r\n    price: 200,\r\n  },\r\n];\r\n"],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;AAAA;AAAA;AAAA;AAAA;AAAA;;;ACAO,IAAM,WAAW;AAAA,EACtB;AAAA,IACE,IAAI;AAAA,IACJ,OAAO;AAAA,IACP,aAAa;AAAA,IACb,OAAO;AAAA,EACT;AAAA,EACA;AAAA,IACE,IAAI;AAAA,IACJ,OAAO;AAAA,IACP,aAAa;AAAA,IACb,OAAO;AAAA,EACT;AAAA,EACA;AAAA,IACE,IAAI;AAAA,IACJ,OAAO;AAAA,IACP,aAAa;AAAA,IACb,OAAO;AAAA,EACT;AACF;;;ADjBO,IAAM,UAAU,YAAY;AAClC,SAAO;AAAA,IACN,YAAY;AAAA,IACZ,SAAS;AAAA,MACR,+BAA+B;AAAA,MAC/B,gCAAgC;AAAA,MAChC,gCAAgC;AAAA,IACjC;AAAA,IACA,MAAM,KAAK,UAAU,QAAQ;AAAA,EAC9B;AACD;",
+  "names": []
+}
