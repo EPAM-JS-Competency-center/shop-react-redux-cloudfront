@@ -9,10 +9,10 @@ export function useAvailableProducts() {
     "available-products",
     async () => {
       const res = await axios.get<AvailableProduct[]>(
-        `${API_PATHS.bff}/products`,
+        `${API_PATHS.bff}/products`
       );
       return res.data;
-    },
+    }
   );
 }
 
@@ -20,7 +20,7 @@ export function useInvalidateAvailableProducts() {
   const queryClient = useQueryClient();
   return React.useCallback(
     () => queryClient.invalidateQueries("available-products", { exact: true }),
-    [],
+    []
   );
 }
 
@@ -29,11 +29,11 @@ export function useAvailableProduct(id?: string) {
     ["product", { id }],
     async () => {
       const res = await axios.get<AvailableProduct>(
-        `${API_PATHS.bff}/products/${id}`,
+        `${API_PATHS.bff}/products/${id}`
       );
       return res.data;
     },
-    { enabled: !!id },
+    { enabled: !!id }
   );
 }
 
@@ -42,7 +42,7 @@ export function useRemoveProductCache() {
   return React.useCallback(
     (id?: string) =>
       queryClient.removeQueries(["product", { id }], { exact: true }),
-    [],
+    []
   );
 }
 
@@ -52,7 +52,7 @@ export function useUpsertAvailableProduct() {
       headers: {
         Authorization: `Basic ${localStorage.getItem("authorization_token")}`,
       },
-    }),
+    })
   );
 }
 
@@ -62,6 +62,6 @@ export function useDeleteAvailableProduct() {
       headers: {
         Authorization: `Basic ${localStorage.getItem("authorization_token")}`,
       },
-    }),
+    })
   );
 }
