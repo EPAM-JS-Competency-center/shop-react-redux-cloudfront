@@ -69,3 +69,11 @@ Combination of `cloudfront:setup` and `cloudfront:build:deploy` commands with or
 ### `serverless:remove`
 
 Remove an entire stack configured in `serverless.yml` via CloudFormation.
+
+## Deployment URLs
+
+### S3 Website URL
+http://javlonbek-shop-website.s3-website-ap-southeast-2.amazonaws.com
+
+### CloudFront URL
+Not available yet - AWS account verification pending (support ticket created)
