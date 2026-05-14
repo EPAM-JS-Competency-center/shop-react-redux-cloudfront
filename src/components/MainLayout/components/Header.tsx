@@ -33,7 +33,7 @@ export default function Header() {
             underline="none"
             to="/"
           >
-            My Store!
+            My Store Changed from CDK 2.0!
           </Link>
         </Typography>
 
